@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rhysora — Health Data Informatics Platform</title>
+<meta name="description" content="Rhysora builds health informatics tools for hospital laboratories, radiology departments, research teams, and the pharmaceutical industry.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23005EB8'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dy='.35em' font-family='Segoe UI, sans-serif' font-size='20' font-weight='700' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Rhysora home">Rhysora</a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="https://app.rhysora.com/login" class="btn btn-ghost">Log in</a>
+      <a href="https://app.rhysora.com/register" class="btn btn-primary">Try free</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="7" x2="21" y2="7"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="17" x2="21" y2="17"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <h1>Health Data Informatics Platform</h1>
+      <p class="hero-sub">Developed by healthcare informatics specialists with frontline clinical laboratory experience.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary btn-lg">Explore products</a>
+        <a href="#contact" class="btn btn-secondary btn-lg">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Products</span>
+      <h2>Our Products</h2>
+      <p>Two focused platforms. One shared foundation of validated terminology infrastructure.</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- CARD 1 — Terminology Mapping -->
+      <article class="product-card reveal">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600" alt="Clinical laboratory analysis workstation" loading="lazy">
+        </div>
+        <div class="product-body">
+          <div class="product-icon-row">
+            <div class="product-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6v4l4.5 10.5A2 2 0 0 1 17.7 21H6.3a2 2 0 0 1-1.8-3.5L9 7V3z"/>
+                <line x1="9" y1="3" x2="15" y2="3"/>
+                <line x1="7.5" y1="13" x2="16.5" y2="13"/>
+              </svg>
+            </div>
+            <span class="badge badge-available">Available now</span>
+          </div>
+
+          <h3>Terminology Mapping</h3>
+          <p class="product-subtitle">For hospital laboratories and radiology departments</p>
+
+          <p class="product-desc">Map local pathology and radiology test codes to national coding standards in minutes. Automated matching with clinical review workflow, audit trail, and evidence pack generation.</p>
+
+          <ul class="product-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>SNOMED CT&reg; PaLM and NICIP mapping</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>87% automated first-pass accuracy</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>SHA-256 tamper-proof audit trail</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>Evidence pack for inspections</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>Compatible with DAPB4101 and DIDS v2.0</span>
+            </li>
+          </ul>
+
+          <div class="product-cta">
+            <a href="https://app.rhysora.com/register" class="btn btn-primary">Try free &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 — Synthetic Patient Data -->
+      <article class="product-card reveal">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Research data dashboard" loading="lazy">
+        </div>
+        <div class="product-body">
+          <div class="product-icon-row">
+            <div class="product-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 3c5 4 9 6 14 0"/>
+                <path d="M5 21c5-4 9-6 14 0"/>
+                <path d="M5 3c0 6 14 12 14 18"/>
+                <path d="M19 3c0 6-14 12-14 18"/>
+                <line x1="7.5" y1="8" x2="16.5" y2="8"/>
+                <line x1="7.5" y1="16" x2="16.5" y2="16"/>
+              </svg>
+            </div>
+            <span class="badge badge-coming">Coming 2026</span>
+          </div>
+
+          <h3>Synthetic Patient Data</h3>
+          <p class="product-subtitle">For pharmaceutical research, academia, and health service planning</p>
+
+          <p class="product-desc">Generate clinically coherent, longitudinal primary care patient records from published clinical evidence. No real patient data required at any stage.</p>
+
+          <ul class="product-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>170 clinical condition pathways</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>Pharmacological simulation engine</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>NICE-compatible health economic outputs</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>Validated against published UK health statistics</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 20 6"/></svg>
+              <span>Multi-format research database export</span>
+            </li>
+          </ul>
+
+          <div class="product-cta">
+            <a href="mailto:regan@rhysora.com?subject=Synthetic%20Data%20Interest" class="btn btn-secondary">Register interest &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- INFRASTRUCTURE -->
+<section class="section infra">
+  <div class="container">
+    <h2 class="reveal">Built on UK Health Data Infrastructure</h2>
+
+    <div class="infra-grid">
+
+      <div class="infra-item reveal">
+        <div class="infra-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+            <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/>
+            <path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+          </svg>
+        </div>
+        <h4>87,000+ Clinical Concepts</h4>
+        <p>Connected to national terminology services via FHIR</p>
+      </div>
+
+      <div class="infra-item reveal">
+        <div class="infra-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5v7c0 5 3.5 9 8 10 4.5-1 8-5 8-10V5l-8-3z"/>
+            <polyline points="9 12 11 14 15 10"/>
+          </svg>
+        </div>
+        <h4>Validated Terminologies</h4>
+        <p>SNOMED CT, dm+d, ICD-10, OPCS-4, NICIP</p>
+      </div>
+
+      <div class="infra-item reveal">
+        <div class="infra-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="8 12 11 15 16 9"/>
+          </svg>
+        </div>
+        <h4>Quality Assured</h4>
+        <p>Automated verification ensures mappings reflect current national coding standards</p>
+      </div>
+
+      <div class="infra-item reveal">
+        <div class="infra-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="11" width="16" height="10" rx="2"/>
+            <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            <circle cx="12" cy="16" r="1.2" fill="currentColor"/>
+          </svg>
+        </div>
+        <h4>No Patient Data</h4>
+        <p>Neither product processes patient-identifiable information</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-inner reveal">
+      <span class="section-eyebrow">About</span>
+      <h2>About Rhysora</h2>
+      <p>Rhysora is a health informatics platform developed by Wilrhys LTD. We build tools that help healthcare professionals, researchers, and pharmaceutical teams work with health data safely and efficiently.</p>
+      <p>Our team combines clinical laboratory experience, health informatics expertise, and healthcare commercial knowledge to build products that understand real clinical workflows.</p>
+      <p>Both products share the same foundation: validated connections to national terminology services, deep understanding of UK clinical coding standards, and a commitment to operating without patient data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">Contact</span>
+      <h2>Get in Touch</h2>
+      <p>We are happy to answer questions about the platform, our products, or partnership opportunities.</p>
+    </div>
+
+    <div class="contact-email-wrap reveal">
+      <a href="mailto:regan@rhysora.com" class="contact-email" aria-label="Email regan at rhysora dot com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <polyline points="3 7 12 13 21 7"/>
+        </svg>
+        <span>regan@rhysora.com</span>
+      </a>
+    </div>
+
+    <div class="contact-address reveal">
+      <strong>Wilrhys LTD</strong>
+      Stevenage, Hertfordshire<br>
+      United Kingdom
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>Wilrhys LTD &copy; 2026</div>
+    <ul class="footer-links">
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <div class="footer-right"><a href="mailto:regan@rhysora.com">regan@rhysora.com</a></div>
+  </div>
+  <div class="footer-legal">
+    SNOMED&reg; and SNOMED CT&reg; are registered trademarks of SNOMED International. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  (function() {
+    var nav = document.getElementById('nav');
+    var toggle = document.getElementById('navToggle');
+    if (!nav || !toggle) return;
+
+    toggle.addEventListener('click', function() {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+
+    nav.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+
+  // Reveal on scroll
+  (function() {
+    var items = document.querySelectorAll('.reveal');
+    if (!items.length) return;
+
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function(el) { el.classList.add('visible'); });
+      return;
+    }
+
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    items.forEach(function(el) { observer.observe(el); });
+  })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — Rhysora</title>
+<meta name="description" content="Terms of service for Rhysora, a health informatics platform by Wilrhys LTD.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23005EB8'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dy='.35em' font-family='Segoe UI, sans-serif' font-size='20' font-weight='700' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Rhysora home">Rhysora</a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="https://app.rhysora.com/login" class="btn btn-ghost">Log in</a>
+      <a href="https://app.rhysora.com/register" class="btn btn-primary">Try free</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="7" x2="21" y2="7"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="17" x2="21" y2="17"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="legal">
+  <div class="container legal-inner">
+    <a href="index.html" class="legal-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 6 9 12 15 18"/>
+      </svg>
+      Back to home
+    </a>
+
+    <h1>Terms of Service</h1>
+    <p class="legal-updated">Last updated: April 2026</p>
+
+    <h2>1. Service Provider</h2>
+    <p>This service is provided by Wilrhys LTD, registered in England.</p>
+
+    <h2>2. Beta Status</h2>
+    <p>The terminology mapping platform is currently in public beta. Features and availability may change.</p>
+
+    <h2>3. Acceptable Use</h2>
+    <p>Do not upload patient-identifiable data. The service is designed for terminology mapping of test code descriptions only.</p>
+
+    <h2>4. Your Data</h2>
+    <p>You own your mapping data. Anonymised terminology patterns may be retained to improve service accuracy for all users.</p>
+
+    <h2>5. Disclaimer</h2>
+    <p>This service is provided as-is during the beta period. It is not a medical device and does not provide clinical advice. All mapping suggestions require human professional review before use.</p>
+
+    <h2>6. Accounts</h2>
+    <p>We may terminate accounts used in violation of these terms.</p>
+
+    <h2>7. Subscriptions</h2>
+    <p>Paid subscriptions can be cancelled at any time. No refunds are issued for partial billing periods.</p>
+
+    <h2>8. Governing Law</h2>
+    <p>These terms are governed by the laws of England and Wales.</p>
+
+    <h2>9. Contact</h2>
+    <p><a href="mailto:regan@rhysora.com">regan@rhysora.com</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>Wilrhys LTD &copy; 2026</div>
+    <ul class="footer-links">
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <div class="footer-right"><a href="mailto:regan@rhysora.com">regan@rhysora.com</a></div>
+  </div>
+  <div class="footer-legal">
+    SNOMED&reg; and SNOMED CT&reg; are registered trademarks of SNOMED International. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  (function() {
+    var nav = document.getElementById('nav');
+    var toggle = document.getElementById('navToggle');
+    if (!nav || !toggle) return;
+    toggle.addEventListener('click', function() {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+
+</body>
+</html>
